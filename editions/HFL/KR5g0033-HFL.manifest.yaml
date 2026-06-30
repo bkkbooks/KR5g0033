@@ -1,0 +1,160 @@
+canonical_identifier: bkk:krp/KR5g0033/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0033/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道門定制
+  date: '2015-08-29 02:48:33.215373'
+  source:
+    repository: kanripo
+    path: KR5g0033
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0033_000-HFL.yaml, hash: 'sha256:146cc42e2ef6788c0f35f8e9d1b1b44ea187eb99daa19281abfd0379f6c226f4'}
+  - {seq: 1, filename: KR5g0033_001-HFL.yaml, hash: 'sha256:7042bf559545c187a8317f7918abd1b4c89549756a7570c58314d56d355b89c8'}
+  - {seq: 2, filename: KR5g0033_002-HFL.yaml, hash: 'sha256:8d73629a806bb5d9307b03fb4f085f554e30f005d75f9144a265a01b5ecb4427'}
+  - {seq: 3, filename: KR5g0033_003-HFL.yaml, hash: 'sha256:7ccf220b66ee4ce4048e4715f7881ac1108af7b7abde0bcd2ca75ff5c256816b'}
+  - {seq: 4, filename: KR5g0033_004-HFL.yaml, hash: 'sha256:d05778c8f1980b058feb2615649bc0eb48486583ce51d2fc25be0350b9a14abb'}
+  - {seq: 5, filename: KR5g0033_005-HFL.yaml, hash: 'sha256:2eb79b525053b802386939a5fa7e4efc9be5dff28fefa64769c3b216387020ef'}
+  - {seq: 6, filename: KR5g0033_006-HFL.yaml, hash: 'sha256:c97140700bef9ba6984842a8bd618e678cc7765d78aff09ab6d16cd462b4a7c0'}
+  - {seq: 7, filename: KR5g0033_007-HFL.yaml, hash: 'sha256:bbdf280b94a3b5037b076cc03e76341fbc885b207ee4996bb035f379a5000116'}
+  - {seq: 8, filename: KR5g0033_008-HFL.yaml, hash: 'sha256:112279c2866771e40d9c0502b0ab7cdbf14ccfbc2c4db4c46d9707ef043a4808'}
+  - {seq: 9, filename: KR5g0033_009-HFL.yaml, hash: 'sha256:79f8d4f107b6d81971fc8bf651ba68b51ac01504f33b1a1ea96b2d76bc36e045'}
+  - {seq: 10, filename: KR5g0033_010-HFL.yaml, hash: 'sha256:aa47d2e764a327276eca2c7960ae8f8e7a085f4bc7af244758e71d77ed45eb68'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0033_000-HFL.markers.yaml, hash: 'sha256:a762d6a7c3d8fcddb872600c076740d56c4bd492640cfa47221ad2214bdda46f'}
+  - {seq: 1, role: markers, filename: assets/KR5g0033_001-HFL.markers.yaml, hash: 'sha256:446a237b66d64f468763c5e0b7aff4df89d75ec88fef03599377473d1bbdaba6'}
+  - {seq: 2, role: markers, filename: assets/KR5g0033_002-HFL.markers.yaml, hash: 'sha256:ffe588bb64cc5944f693a4c0bc2415b2adbfccbe432bf1f7539fd08812a19e91'}
+  - {seq: 3, role: markers, filename: assets/KR5g0033_003-HFL.markers.yaml, hash: 'sha256:a00e37d02c99cf5f7fbe7505a541aa2ae6cf7ae3fa91e72185040b01813a2f57'}
+  - {seq: 4, role: markers, filename: assets/KR5g0033_004-HFL.markers.yaml, hash: 'sha256:74e6a36ecd356693a69d7de589697f797b8944a47bf90abfb0c79c99fc82267f'}
+  - {seq: 5, role: markers, filename: assets/KR5g0033_005-HFL.markers.yaml, hash: 'sha256:8f8775ec599bf071e3fcc6dd30e14f411fe4a90dc929eb04dddaee1281b81bba'}
+  - {seq: 6, role: markers, filename: assets/KR5g0033_006-HFL.markers.yaml, hash: 'sha256:b2521d94181dbcb45c992238e550701a7b7df1c58410a1de035d0f343f7f8b72'}
+  - {seq: 7, role: markers, filename: assets/KR5g0033_007-HFL.markers.yaml, hash: 'sha256:d624f46bea16a8c2e1c71036433451a3ad770d8343ff8381d2ca367e49f0e02a'}
+  - {seq: 8, role: markers, filename: assets/KR5g0033_008-HFL.markers.yaml, hash: 'sha256:49db8bab130e28a33e2e4ca867c96645720eee7a8caa9de4d042b132d6875937'}
+  - {seq: 9, role: markers, filename: assets/KR5g0033_009-HFL.markers.yaml, hash: 'sha256:239c4a1015c722c7131a5f6571baf1b92347bc5f17dd7c4accd15c406c64537c'}
+  - {seq: 10, role: markers, filename: assets/KR5g0033_010-HFL.markers.yaml, hash: 'sha256:4d6aea4f7891c920704fc7946c90bd8f5462b78fa5973d9559176dc876b169f9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0033_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 226
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5g0033_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 12699
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5g0033_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 4467
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5g0033_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 13827
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5g0033_HFL_004-001a
+    span:
+    - body
+    - 0
+    - 3337
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5g0033_HFL_005-001a
+    span:
+    - body
+    - 0
+    - 4093
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5g0033_HFL_006-001a
+    span:
+    - body
+    - 0
+    - 3839
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5g0033_HFL_007-001a
+    span:
+    - body
+    - 0
+    - 9956
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5g0033_HFL_008-001a
+    span:
+    - body
+    - 0
+    - 4788
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5g0033_HFL_009-001a
+    span:
+    - body
+    - 0
+    - 5830
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5g0033_HFL_010-001a
+    span:
+    - body
+    - 0
+    - 3079
+  label: juan 010
+  type: section
+  level: 1
+hash: sha256:826ff150514b25b660e332df32dd033e29197bb6c3f36fb9604baf3c9f39ac70

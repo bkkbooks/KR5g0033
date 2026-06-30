@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5g0033/ZTDZ/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 道門定制序丙一至簡易者道而至詳備者禮凡人之所以事天者道也因事天而起至誠之心者有禮存焉此聖人垂世立教之本㫖也然於繁簡之間當有所折𠂻而不可過也道門齋醮簡牘之設古者止符篆朱章而巳其他表狀文移之屬皆後世以人間禮兼考合經教而増益者所在無定式或得之詳備而失簡易之㫖使力所不逮者不可跂及或失之鹵莽而使盡敬事天者無所考定不愜其意元素常竊患之欲别爲校定使之適中俾略者不得隱而繁者不得踰則事天奉道之禮不因人而隆殺其他有合講明具于下方當有能辯之者淳熈戊申唐安𨞪江樸庵吕元素識
+  hash: sha256:287c3ee727be365949c913de06b8f77d992940888117aa834786e06d8e0c7c0b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5g0033_SJB_000-310653c, image: sjb/31/310653c.png}
+metadata:
+  title: 道門定制
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+  date: '2015-08-29 02:48:33.215373'
+  source:
+    repository: kanripo
+    path: KR5g0033/KR5g0033_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:fd9dfd8759d2b39b69f0a0241555c96fb4f9f35162647de9e675d9aa996ebb2e
